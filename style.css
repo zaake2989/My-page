@@ -19,7 +19,7 @@ header.box {
 .box h1 { font-size: 1.5rem; margin: 0; }
 .box h3, .box h5 { color: #2563eb; }
 
-.box a { color: #dc2626; }
+.box a { color: #1e8311; }
 .box a:hover { color: #1d4ed8; }
 
 .profile-img {
@@ -37,7 +37,7 @@ header.box {
   color: #ffffff;
   border: none;
 }
-.btn-outline-light:hover { background: #dc2626; color: #ffffff; }
+.btn-outline-light:hover { background: #1a922a; color: #ffffff; }
 
 footer.box {
   background: #1f2933;
