@@ -1,8 +1,52 @@
-body { background: #f2f4f8; font-family: "Segoe UI", Arial, sans-serif; }
-.box { background: #111; color: #fff; border-radius: 8px; padding: 20px; }
+body {
+  background: #eef2f7;
+  font-family: Arial, sans-serif;
+  color: #1f2933;
+}
+
+.box {
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+header.box {
+  background: #2563eb;
+  color: #ffffff;
+}
+
 .box h1 { font-size: 1.5rem; margin: 0; }
-.box a { color: #4dd0ff; }
-.box a:hover { color: #fff; }
-.profile-img { width: 100%; max-width: 260px; height: 260px; object-fit: cover; border-radius: 8px; border: 3px solid #4dd0ff; }
-footer.box { padding: 12px; font-size: 0.9rem; }
-@media (min-width: 768px) { .box h1 { font-size: 2.2rem; } }
+.box h3, .box h5 { color: #2563eb; }
+
+.box a { color: #dc2626; }
+.box a:hover { color: #1d4ed8; }
+
+.profile-img {
+  width: 100%;
+  max-width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #2563eb;
+  cursor: pointer;
+}
+
+.btn-outline-light {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+}
+.btn-outline-light:hover { background: #dc2626; color: #ffffff; }
+
+footer.box {
+  background: #1f2933;
+  color: #ffffff;
+  border-color: #1f2933;
+  padding: 12px;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .box h1 { font-size: 2.2rem; }
+}
