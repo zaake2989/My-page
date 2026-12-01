@@ -1,26 +1,26 @@
 body {
-  background: #eef2f7;
+  background: #f1f5f2;
   font-family: Arial, sans-serif;
-  color: #1f2933;
+  color: #5f86ad;
 }
 
 .box {
   background: #ffffff;
-  border: 2px solid #2563eb;
+  border: 2px solid #25cdeb;
   border-radius: 8px;
   padding: 20px;
 }
 
 header.box {
-  background: #2563eb;
+  background: #bda313;
   color: #ffffff;
 }
 
 .box h1 { font-size: 1.5rem; margin: 0; }
-.box h3, .box h5 { color: #2563eb; }
+.box h3, .box h5 { color: #25ebd1; }
 
-.box a { color: #dc2626; }
-.box a:hover { color: #1d4ed8; }
+.box a { color: #26dc3e; }
+.box a:hover { color: #1dc2d8; }
 
 .profile-img {
   width: 100%;
@@ -28,7 +28,7 @@ header.box {
   height: 260px;
   object-fit: cover;
   border-radius: 8px;
-  border: 3px solid #2563eb;
+  border: 3px solid #25aceb;
   cursor: pointer;
 }
 
